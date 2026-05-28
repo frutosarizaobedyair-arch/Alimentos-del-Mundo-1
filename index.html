@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9958380932346765"
+     crossorigin="anonymous"></script>
+  <title>Alimentos del Mundo</title>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fff8f0;
+      color: #333;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Bordes decorativos con platos */
+    body::before,
+    body::after {
+      content: "🍕 🍔 🍣 🍜 🍩 🍇 🍉 🍗 🍰 🍟 🍤 🍎 🍕 🍔 🍣 🍜 🍩 🍇 🍉 🍗 🍰 🍟 🍤 🍎";
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 60px;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 30px;
+      background: #ffdfb9;
+      padding: 10px;
+      z-index: 1;
+    }
+
+    body::before {
+      left: 0;
+    }
+
+    body::after {
+      right: 0;
+    }
+
+    header {
+      background: linear-gradient(90deg, #f8a75c, #fac274);
+      color: white;
+      text-align: center;
+      padding: 30px;
+      position: relative;
+      z-index: 2;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    main {
+      width: 85%;
+      margin: auto;
+      padding: 40px 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .contenedor {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .tarjeta {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .tarjeta:hover {
+      transform: scale(1.03);
+    }
+
+    .tarjeta img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .contenido {
+      padding: 20px;
+    }
+
+    .contenido h2 {
+      color: #ff6a00;
+      margin-bottom: 10px;
+    }
+
+    .contenido p {
+      margin-bottom: 15px;
+      line-height: 1.5;
+    }
+
+    .mas-info {
+      display: block;
+      text-align: center;
+      margin-top: 15px;
+      color: #ff6a00;
+      font-weight: bold;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .mas-info:hover {
+      color: #cc5200;
+      text-decoration: underline;
+    }
+
+    .boton {
+      display: inline-block;
+      padding: 10px 18px;
+      background: #ff7b00;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+
+    .boton:hover {
+      background: #e55d00;
+    }
+
+    .seccion-extra {
+      margin-top: 50px;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+
+    .seccion-extra h2 {
+      color: #ff6a00;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .seccion-extra p {
+      line-height: 1.8;
+      margin-bottom: 15px;
+      font-size: 1.1rem;
+    }
+
+    .boton-extra {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 25px;
+      background: #ff7b00;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .boton-extra:hover {
+      background: #d95c00;
+    }
+
+    footer {
+      text-align: center;
+      background: #ffb347;
+      color: white;
+      padding: 20px;
+      margin-top: 30px;
+      position: relative;
+      z-index: 2;
+    }
+
+    @media(max-width: 768px) {
+      body::before,
+      body::after {
+        display: none;
+      }
+
+      main {
+        width: 95%;
+      }
+
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌍 Alimentos del Mundo 🍽️</h1>
+    <p>Descubre comidas típicas de diferentes países y aprende más con videos en YouTube.</p>
+  </header>
+
+  <main>
+    <div class="contenedor">
+
+      <div class="tarjeta">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Pizza-3007395.jpg" alt="Pizza italiana">
+        <div class="contenido">
+          <h2>Pizza - Italia</h2>
+          <p>La pizza es uno de los alimentos más famosos del mundo, originaria de Italia y conocida por su delicioso queso y salsa de tomate.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=historia+de+la+pizza" target="_blank">Ver video</a>
+          <a class="mas-info" href="https://es.wikipedia.org/wiki/Pizza" target="_blank">Ver más</a>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Sushi_platter.jpg" alt="Sushi japonés">
+        <div class="contenido">
+          <h2>Sushi - Japón</h2>
+          <p>El sushi es un plato japonés preparado con arroz, pescado y vegetales. Es reconocido mundialmente por su sabor y presentación.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=que+es+el+sushi" target="_blank">Ver video</a>
+          <a class="mas-info" href="https://es.wikipedia.org/wiki/Sushi" target="_blank">Ver más</a>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTldXFI5WLah85v5Nez67NZcFgpm24QkRuYPg&s">
+        <div class="contenido">
+          <h2>Hamburguesa - Estados Unidos</h2>
+          <p><strong>Origen:</strong> Estados Unidos</p>
+          <p><strong>Ingredientes:</strong> Carne, pan, queso y vegetales.</p>
+          <p>La hamburguesa es un alimento muy popular que combina carne, pan y diferentes ingredientes como queso, vegetales y salsas.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=historia+de+la+hamburguesa" target="_blank">Ver video</a>
+          <a class="mas-info" href="https://es.wikipedia.org/wiki/Hamburguesa" target="_blank">Ver más</a>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <img src="https://mardefondo.com.mx/wp-content/uploads/2023/09/pexels-marcelo-verfe-16743489-1-1-1024x678.jpg">
+        <div class="contenido">
+          <h2>Paella - España</h2>
+          <p><strong>Origen:</strong> España</p>
+          <p><strong>Ingredientes:</strong> Arroz, mariscos y verduras.</p>
+          <p>La paella es uno de los platos más representativos de España, preparada con arroz, mariscos, pollo y verduras.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=como+hacer+paella" target="_blank">Ver video</a>
+          <a class="mas-info" href="https://es.wikipedia.org/wiki/Paella" target="_blank">Ver más</a>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <img src="https://www.elespectador.com/resizer/tyGJPN_YmWpagQFeXq_YYOxAKjY=/arc-anglerfish-arc2-prod-elespectador/public/2AVD5Z6Y2ZFWHETPQGCPLMNK4A.jpg">
+        <div class="contenido">
+          <h2>Ceviche - Perú</h2>
+          <p><strong>Origen:</strong> Perú</p>
+          <p><strong>Ingredientes:</strong> Pescado, limón y cebolla.</p>
+          <p>El ceviche es un plato típico de Perú preparado con pescado marinado en limón y acompañado con cebolla y maíz.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=ceviche+peruano" target="_blank">Ver video</a>
+          <a class="mas-info" href="https://es.wikipedia.org/wiki/Cebiche" target="_blank">Ver más</a>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <img src="https://www.pequerecetas.com/wp-content/uploads/2020/10/tacos-mexicanos.jpg">
+        <div class="contenido">
+          <h2>Tacos - México</h2>
+          <p><strong>Origen:</strong> México</p>
+          <p><strong>Ingredientes:</strong> Tortillas y diferentes carnes.</p>
+          <p>Los tacos son una comida tradicional mexicana preparada con tortillas y diferentes rellenos como carne, pollo o vegetales.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=tacos+mexicanos" target="_blank">Ver video</a>
+          <a class="mas-info" href="https://es.wikipedia.org/wiki/Taco" target="_blank">Ver más</a>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <img src="https://imag.bonviveur.com/arepas-colombianas-con-queso-partidas.jpg">
+        <div class="contenido">a.org/wikipedia/commons/thu
+          <h2>Arepas - Colombia</h2>
+          <p><strong>Origen:</strong> Colombia</p>
+          <p><strong>Ingredientes:</strong> Masa de maíz y queso.</p>
+          <p>Las arepas son un alimento tradicional colombiano hecho de maíz y acompañado con queso, carne o huevo.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=arepas+colombianas" target="_blank">Ver video</a>
+          <a class="mas-info" href="https://es.wikipedia.org/wiki/Arepa" target="_blank">Ver más</a>
+        </div>
+      </div>
+
+      <div class="tarjeta">
+        <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2023/04/butter-chicken-recipe.jpg">
+        <div class="contenido">
+          <h2>Butter Chicken - India</h2>
+          <p><strong>Origen:</strong> India</p>
+          <p><strong>Ingredientes:</strong> Pollo, mantequilla y especias.</p>
+          <p>Este famoso plato indio está preparado con pollo en salsa cremosa con especias tradicionales de la India.</p>
+          <a class="boton" href="https://www.youtube.com/results?search_query=butter+chicken+india" target="_blank">Ver video</a>
+          <a class="mas-info" href="https://es.wikipedia.org/wiki/Butter_chicken" target="_blank">Ver más</a>
+        </div>
+      </div>
+
+    </div>
+
+    <section class="seccion-extra">
+      <h2>🍲 Ver más sobre los alimentos del mundo</h2>
+      <p>
+        Los alimentos representan la cultura, historia y tradiciones de cada país. En todo el mundo existen comidas únicas elaboradas con ingredientes naturales, especias y técnicas especiales.
+      </p>
+
+      <p>
+        Algunos alimentos son famosos por su sabor, otros por sus beneficios para la salud o por la manera en que unen a las personas en reuniones familiares y celebraciones.
+      </p>
+
+      <p>
+        La gastronomía mundial incluye comidas dulces, saladas, picantes y tradicionales que forman parte importante de la identidad de cada región.
+      </p>
+
+      <a class="boton-extra" href="https://es.wikipedia.org/wiki/Gastronom%C3%ADa" target="_blank">Ver más información</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 - Página educativa sobre alimentos del mundo 🌎</p>
+  </footer>
+
+</body>
+</html>
